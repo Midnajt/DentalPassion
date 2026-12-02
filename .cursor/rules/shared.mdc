@@ -40,6 +40,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-W korzeniu repo leży `grok-bot-pierwszy-prompt.md`: pierwsza wiadomość do bota Grok DentalPassion (raporty ze screenów, edycja strony, kampanie Google Ads, granice FTP i panelu).
-Wzorzec raportu to październik 2026, plik `MonthlyReports/DentalPassion raport październik 2 z 12 - 2026.pdf`; numer „2 z 12” jest koleją cyklu, nie numerem miesiąca.
-Opis tej sesji: `.cursor/reports/grok_bot_prompt_20261202.md`. W `template/` nadal jest szablon rzadowyprogramklub.pl, a skip-link `href="#main"` w dentalpassion wciąż otwiera 404.
+Na blogu są trzy wpisy z listopada 2026: `#blog/from-occlusion-to-posture-2026`, `#blog/philips-zoom-warszawa-2026` oraz `#blog/itero-lumina-infodent-2026` (wykład o iTero Lumina, link do infoDENT24).
+Zdjęcia są w `client/assets/events/occlusion-posture/`, `philips-zoom/` i `infodent/`; opis sesji: `.cursor/reports/blog_listopad_20261202.md`.
+Prompt bota Grok zostaje w `grok-bot-pierwszy-prompt.md`. Skip-link `href="#main"` w dentalpassion nadal otwiera 404. Publikacji na FTP nie było.

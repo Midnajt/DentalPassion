@@ -1,0 +1,2 @@
+21.11.2026 za mną dzień w doborowym towarzystwie z branży stomatologicznej, szkolenie Philips Zoom wybielanie. 
+Szkolenia to nie tylko dawka wiedzy to spotkania, wymiana doświadczeń i miło spędzony czas.

@@ -20,5 +20,8 @@ Oryginały leżą w `client/assets/`. Kopie publiczne (te same URL-e co na produ
 | `events/first/*.jpg` | Wpis Seeking Occlusion |
 | `events/summer/reel-thumb.jpg` | Wpis wakacyjny / rolka |
 | `events/postural/1.png`–`3.png` | Wpis SOSPP / moduł II (plakat, wykład, grupa) |
+| `events/occlusion-posture/*.jpg` | Wpis „From Occlusion to Posture”, 22 listopada 2026 (płaszczyzny czaszki, certyfikat, błona bębenkowa, czaszka płodu) |
+| `events/philips-zoom/*.jpg` | Wpis Akademii Philips Zoom!, 21 listopada 2026 (pokaz, roll-up, sala, plakat, portret) |
+| `events/infodent/webinar.png` | Wpis o webinarze Infodent, 4 listopada 2026 (studio infoDENT24, wykład o iTero Lumina) |
 
 Import w kodzie: `?url` (logo bez konwersji). Zdjęcia treści można też importować `?as=picture` (vite-imagetools).

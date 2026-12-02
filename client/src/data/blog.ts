@@ -18,6 +18,174 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "from-occlusion-to-posture-2026",
+    title: {
+      pl: "Zakończenie kursu „From Occlusion to Posture”",
+      en: "Closing the “From Occlusion to Posture” course",
+    },
+    date: "2026-11-22",
+    dateLabel: { pl: "22 listopada 2026", en: "22 November 2026" },
+    excerpt: {
+      pl: "Lek. dent. Marcin Mazik zamknął roczny kurs o okluzji i postawie. W gabinecie zostaje spojrzenie na pacjenta, w którym zgryz, mięśnie i objawy odległe od zębów układają się w jedną całość.",
+      en: "Marcin Mazik, DDS, completed a year-long course on occlusion and posture. What stays in the practice is a view of the patient in which the bite, the muscles and symptoms far from the teeth form one picture.",
+    },
+    cover: assets.events.occlusionPosture[0],
+    images: [
+      {
+        src: assets.events.occlusionPosture[0],
+        alt: {
+          pl: "Slajd z płaszczyznami czaszki i linią zgryzu podczas kursu From Occlusion to Posture",
+          en: "Slide showing cranial planes and the bite line during the From Occlusion to Posture course",
+        },
+      },
+      {
+        src: assets.events.occlusionPosture[1],
+        alt: {
+          pl: "Lek. dent. Marcin Mazik z certyfikatem ukończenia kursu From Occlusion to Posture",
+          en: "Marcin Mazik, DDS, with the certificate of the From Occlusion to Posture course",
+        },
+      },
+      {
+        src: assets.events.occlusionPosture[2],
+        alt: {
+          pl: "Wykład o mięśniu napinającym błonę bębenkową i odruchach związanych ze słuchem",
+          en: "Lecture on the tensor tympani muscle and hearing-related reflexes",
+        },
+      },
+      {
+        src: assets.events.occlusionPosture[3],
+        alt: {
+          pl: "Slajd o zmianie kształtu czaszki i mózgu płodu w czasie porodu",
+          en: "Slide on how the fetal skull and brain change shape during birth",
+        },
+      },
+    ],
+    paragraphs: [
+      {
+        pl: "22 listopada 2026 roku lek. dent. Marcin Mazik zakończył roczny kurs „From Occlusion to Posture: A Systemic Approach to the Patient”. Przez ten czas szkolenie wracało do jednego pytania: jak okluzja i postawa ciała składają się na obraz całego pacjenta, a nie na dwa osobne tematy.",
+        en: "On 22 November 2026 Marcin Mazik, DDS, completed the year-long course “From Occlusion to Posture: A Systemic Approach to the Patient”. Throughout the year the training kept returning to one question: how occlusion and body posture make up one picture of the patient, rather than two separate subjects.",
+      },
+      {
+        pl: "Program łączył układ stomatognatyczny z układem mięśniowo-szkieletowym. Na zajęciach wracały anatomia, neurofizjologia i testy kinezjologiczne, a obok nich objawy, które w fotelu dentystycznym łatwo odłożyć na bok — między innymi szumy uszne. Każde spotkanie zostawiało tyle samo nowych pytań, co odpowiedzi.",
+        en: "The programme linked the stomatognathic system with the musculoskeletal system. Anatomy, neurophysiology and kinesiological tests kept coming back, together with symptoms that are easy to set aside in the dental chair — tinnitus among them. Each meeting left as many new questions as answers.",
+      },
+      {
+        pl: "Tę perspektywę zostawiamy w codziennej diagnostyce w dentalpassion: zgryz, napięcie mięśni i postawa są częścią tego samego wywiadu. Zamknięcie kursu nie zamyka tematu. Nauka idzie dalej, a kolejny rok i tak przyniesie następne szkolenie.",
+        en: "We keep that perspective in everyday diagnosis at dentalpassion: the bite, muscle tension and posture belong to the same history. Finishing the course does not close the subject. Learning continues, and the next year will bring another course anyway.",
+      },
+    ],
+    links: [],
+  },
+  {
+    slug: "philips-zoom-warszawa-2026",
+    title: {
+      pl: "Akademia Philips Zoom! w Warszawie",
+      en: "Philips Zoom! Academy in Warsaw",
+    },
+    date: "2026-11-21",
+    dateLabel: { pl: "21 listopada 2026", en: "21 November 2026" },
+    excerpt: {
+      pl: "Higienistka mgr Anna Karwacka spędziła 21 listopada na Akademii Philips Zoom! w Hotelu Sheraton. Szkolenie dotyczyło wybielania w gabinecie i w domu oraz tego, kiedy która metoda ma sens.",
+      en: "Hygienist Anna Karwacka spent 21 November at the Philips Zoom! Academy at the Sheraton Hotel. The course covered in-office and at-home whitening, and when each method makes sense.",
+    },
+    cover: assets.events.philipsZoom[0],
+    images: [
+      {
+        src: assets.events.philipsZoom[0],
+        alt: {
+          pl: "Pokaz wybielania lampą Philips Zoom! WhiteSpeed podczas szkolenia w Warszawie",
+          en: "Whitening demonstration with the Philips Zoom! WhiteSpeed lamp during the Warsaw course",
+        },
+      },
+      {
+        src: assets.events.philipsZoom[1],
+        alt: {
+          pl: "Mgr Anna Karwacka przy roll-upie Philips Zoom! po szkoleniu w Hotelu Sheraton",
+          en: "Anna Karwacka beside the Philips Zoom! banner after the course at the Sheraton Hotel",
+        },
+      },
+      {
+        src: assets.events.philipsZoom[2],
+        alt: {
+          pl: "Uczestnicy Akademii Philips Zoom! na sali szkoleniowej w Warszawie",
+          en: "Participants of the Philips Zoom! Academy in the training room in Warsaw",
+        },
+      },
+      {
+        src: assets.events.philipsZoom[3],
+        alt: {
+          pl: "Plakat Akademii Philips Zoom!, 21 listopada 2026, Hotel Sheraton w Warszawie",
+          en: "Poster for the Philips Zoom! Academy, 21 November 2026, Sheraton Hotel in Warsaw",
+        },
+      },
+      {
+        src: assets.events.philipsZoom[4],
+        alt: {
+          pl: "Mgr Anna Karwacka w dniu szkolenia Philips Zoom! w Warszawie",
+          en: "Anna Karwacka on the day of the Philips Zoom! course in Warsaw",
+        },
+      },
+    ],
+    paragraphs: [
+      {
+        pl: "21 listopada 2026 roku higienistka stomatologiczna mgr Anna Karwacka wzięła udział w Akademii Philips Zoom! w Hotelu Sheraton w Warszawie. Szkolenie prowadziła lic. hig. stom. Karolina Kopciewicz-Kozicka, a na sali spotkali się lekarze dentyści i higienistki.",
+        en: "On 21 November 2026 dental hygienist Anna Karwacka took part in the Philips Zoom! Academy at the Sheraton Hotel in Warsaw. The course was led by Karolina Kopciewicz-Kozicka, and the room brought together dentists and hygienists.",
+      },
+      {
+        pl: "Dzień był o dwóch drogach wybielania: nakładkowej, prowadzonej w domu, oraz gabinetowej z lampą Philips Zoom! WhiteSpeed. Omawiano, kiedy zostawić pacjenta przy nakładkach, kiedy rozważyć lampę, jak działa system i jak rozmawiać o wskazaniach, przeciwwskazaniach oraz o tym, czego wybielanie nie zastąpi.",
+        en: "The day covered two routes to whitening: tray-based treatment used at home, and in-office treatment with the Philips Zoom! WhiteSpeed lamp. The discussion was about when to stay with trays, when to consider the lamp, how the system works, and how to talk about indications, contraindications and what whitening does not replace.",
+      },
+      {
+        pl: "Po części wykładowej był pokaz zabiegu na fotelu. Dla zespołu dentalpassion takie spotkanie jest też wymianą doświadczeń z innymi gabinetami. Do praktyki wraca konkret: metoda dobierana do zębów, dziąseł i oczekiwań pacjenta, a nie obietnica liczby odcieni.",
+        en: "After the lectures there was a chairside demonstration. For the dentalpassion team the meeting was also a chance to compare notes with other practices. What comes back to the clinic is specific: the method is chosen for the teeth, the gums and what the patient expects, not a promise of a number of shades.",
+      },
+    ],
+    links: [],
+  },
+  {
+    slug: "itero-lumina-infodent-2026",
+    title: {
+      pl: "iTero Lumina w codziennej protetyce — webinar Infodent",
+      en: "iTero Lumina in everyday prosthodontics — Infodent webinar",
+    },
+    date: "2026-11-04",
+    dateLabel: { pl: "4 listopada 2026", en: "4 November 2026" },
+    excerpt: {
+      pl: "Lek. dent. Marcin Mazik mówił na webinarze Infodent o skanerze iTero Lumina w zwykłej pracy protetycznej: kilka codziennych przypadków i prosty sposób prowadzenia takiej wizyty.",
+      en: "Marcin Mazik, DDS, spoke at an Infodent webinar about the iTero Lumina scanner in ordinary prosthetic work: a few everyday cases and a simple way to run that visit.",
+    },
+    cover: assets.events.infodentWebinar,
+    images: [
+      {
+        src: assets.events.infodentWebinar,
+        alt: {
+          pl: "Lek. dent. Marcin Mazik w studiu Infodent24 podczas webinaru o skanerze iTero Lumina",
+          en: "Marcin Mazik, DDS, in the Infodent24 studio during a webinar on the iTero Lumina scanner",
+        },
+      },
+    ],
+    paragraphs: [
+      {
+        pl: "4 listopada 2026 roku lek. dent. Marcin Mazik wygłosił wykład podczas webinaru Infodent. Tematem było zastosowanie skanera wewnątrzustnego iTero Lumina w codziennej protetyce, a nie w pojedynczych, pokazowych pracach.",
+        en: "On 4 November 2026 Marcin Mazik, DDS, gave a lecture during an Infodent webinar. The subject was the iTero Lumina intraoral scanner in everyday prosthodontics, rather than in one-off showcase cases.",
+      },
+      {
+        pl: "W wykładzie poszło o kilka zwyczajnych przypadków z fotela i o prosty sposób pracy: skan, decyzja protetyczna i dalsze kroki bez dokładania procedur, które w typowej wizycie nic nie wnoszą. Taki przebieg stosujemy też w dentalpassion, gdy plan obejmuje uzupełnienia i odbudowę zgryzu.",
+        en: "The lecture followed a few ordinary chairside cases and a simple way of working: the scan, the prosthetic decision and the next steps, without procedures that add nothing to a typical visit. We use the same path at dentalpassion when a plan includes restorations and bite reconstruction.",
+      },
+      {
+        pl: "Webinar powstał na zaproszenie Infodent. Relacja ze spotkania jest na profilu infoDENT24.",
+        en: "The webinar was held at Infodent’s invitation. A note from the session is on the infoDENT24 profile.",
+      },
+    ],
+    links: [
+      {
+        href: "https://www.facebook.com/infoDENT24",
+        label: { pl: "Profil infoDENT24 na Facebooku", en: "infoDENT24 on Facebook" },
+      },
+    ],
+  },
+  {
     slug: "wloska-szkola-stomatologii-posturalnej-2026",
     title: {
       pl: "Moduł II Włoskiej Szkoły Stomatologii Posturalnej",

@@ -19,6 +19,16 @@ import reelThumb from "../../assets/events/summer/reel-thumb.jpg?url";
 import postural1 from "../../assets/events/postural/1.png?url";
 import postural2 from "../../assets/events/postural/2.png?url";
 import postural3 from "../../assets/events/postural/3.png?url";
+import occlusionSkull from "../../assets/events/occlusion-posture/skull-planes.jpg?url";
+import occlusionCertificate from "../../assets/events/occlusion-posture/certificate.jpg?url";
+import occlusionTympanum from "../../assets/events/occlusion-posture/tympanum.jpg?url";
+import occlusionFetal from "../../assets/events/occlusion-posture/fetal-skull.jpg?url";
+import zoomDemo from "../../assets/events/philips-zoom/demo.jpg?url";
+import zoomBanner from "../../assets/events/philips-zoom/banner.jpg?url";
+import zoomAudience from "../../assets/events/philips-zoom/audience.jpg?url";
+import zoomPoster from "../../assets/events/philips-zoom/poster.jpg?url";
+import zoomPortrait from "../../assets/events/philips-zoom/portrait.jpg?url";
+import infodentWebinar from "../../assets/events/infodent/webinar.png?url";
 
 export const assets = {
   logo: logoUrl,
@@ -36,6 +46,9 @@ export const assets = {
   events: {
     first: [event1, event2, event3, event4, event5] as const,
     postural: [postural1, postural2, postural3] as const,
+    occlusionPosture: [occlusionSkull, occlusionCertificate, occlusionTympanum, occlusionFetal] as const,
+    philipsZoom: [zoomDemo, zoomBanner, zoomAudience, zoomPoster, zoomPortrait] as const,
+    infodentWebinar,
     reelThumb,
   },
 } as const;

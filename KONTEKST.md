@@ -182,6 +182,9 @@ Zespół (`#zespol/{id}`), lekarz prowadzący Marcin Mazik zawsze pierwszy, resz
 
 Blog (`#blog/{slug}`):
 
+- `from-occlusion-to-posture-2026`
+- `philips-zoom-warszawa-2026`
+- `itero-lumina-infodent-2026`
 - `wloska-szkola-stomatologii-posturalnej-2026`
 - `seeking-occlusion-madrid`
 - `profesjonalna-higienizacja`
